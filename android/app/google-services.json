@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "475483346381",
+    "project_id": "whiteline-prod",
+    "storage_bucket": "whiteline-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475483346381:android:a1711d1e957628ccf66084",
+        "android_client_info": {
+          "package_name": "com.whiteline.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZfNK2IlAK912E46vVL-5He0baHbFEoWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475483346381:android:2f434357cd936701f66084",
+        "android_client_info": {
+          "package_name": "com.whiteline.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZfNK2IlAK912E46vVL-5He0baHbFEoWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
